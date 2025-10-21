@@ -9,7 +9,7 @@ const Hero = () => {
           <Col lg={8}>
             <div className="fade-in">
               <h1 className="display-4 fw-bold mb-4">
-                Hi, I'm Posibabu Yalla 👋
+                Hi, I'm Joginaidu 👋
               </h1>
               <p className="lead mb-4">
                 A passionate Front-End Developer skilled in HTML, CSS, JavaScript, React, and Bootstrap.
@@ -18,7 +18,7 @@ const Hero = () => {
                 <Button 
                   variant="light" 
                   size="lg" 
-                  href="/assets/resume.pdf" 
+                  href="https://drive.google.com/file/d/13spG0Sw38UuNxZ-kMe8GgeGCmuxhh34C/view?usp=sharing" 
                   target="_blank"
                   className="me-2"
                 >
@@ -27,7 +27,7 @@ const Hero = () => {
                 <Button 
                   variant="outline-light" 
                   size="lg" 
-                  href="https://github.com/Posibabu116/" 
+                  href="https://github.com/Jo9gi" 
                   target="_blank"
                   className="me-2"
                 >
@@ -36,7 +36,7 @@ const Hero = () => {
                 <Button 
                   variant="outline-light" 
                   size="lg" 
-                  href="https://www.linkedin.com/in/posibabu-yalla-b7273b292/" 
+                  href="https://www.linkedin.com/in/joginaidusurla-1025jon5/" 
                   target="_blank"
                 >
                   <i className="fab fa-linkedin me-2"></i>LinkedIn

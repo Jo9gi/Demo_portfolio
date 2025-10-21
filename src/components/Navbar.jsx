@@ -5,7 +5,7 @@ const NavigationBar = () => {
   return (
     <Navbar bg="white" expand="lg" fixed="top" className="shadow-sm">
       <Container>
-        <Navbar.Brand href="#home" className="text-primary">Posibabu Yalla</Navbar.Brand>
+        <Navbar.Brand href="#home" className="text-primary">Joginaidu</Navbar.Brand>
         <Navbar.Toggle aria-controls="basic-navbar-nav" />
         <Navbar.Collapse id="basic-navbar-nav">
           <Nav className="ms-auto">
