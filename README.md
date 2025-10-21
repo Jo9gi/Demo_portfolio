@@ -1,4 +1,4 @@
-# Posibabu Yalla - Portfolio Website
+# Joginaidu - Portfolio Website
 
 A modern, responsive portfolio website built with React, Vite, and Bootstrap 5.
 
